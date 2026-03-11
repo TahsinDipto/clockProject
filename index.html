@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Clock</title>
+    <!-- the clock will go in day mode from 6-18 hour -->
+</head>
+<body class="bg-center bg-cover">
+    <section>
+        <div class="container mx-auto flex flex-col gap-8 justify-center items-center h-screen">
+            <div class="w-120 h-120 rounded-full border-4 border-gray-300 relative bg-cover bg-center" id="clock">
+                <div>
+                    <div id="hour" class="w-1 h-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-full origin-bottom" style="transform: rotate(30deg);"></div>
+                    <div id="minute" class="w-1 h-32 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-full origin-bottom" style="transform: rotate(240deg);"></div>
+                    <div id="second" class="w-px h-44 bg-red-500 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-full origin-bottom" style="transform: rotate(84deg);"></div>
+                    <div id="circle" class="w-4 h-4 bg-gray-800 rounded-full absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                </div>
+                <!-- hour markers -->
+                <div class="text-lg absolute top-[5%] right-[27%] transform translate-y-1/2  font-bold">I</div>
+                <div class="text-lg absolute top-[22%] right-[10%] transform translate-y-1/2  font-bold">II</div>
+                <div class="text-lg absolute top-1/2 right-4 transform -translate-y-1/2  font-bold">III</div>
+                <div class="text-lg absolute bottom-[22%] right-[10%] transform -translate-y-1/2  font-bold">IV</div>
+                <div class="text-lg absolute bottom-[4%] right-[26%] transform -translate-y-1/2  font-bold">V</div>
+                <div class="text-lg absolute bottom-4 left-1/2 transform -translate-x-1/2 translate-y-1/2  font-bold">VI</div>
+                <div class="text-lg absolute bottom-[5%] left-[25%] transform -translate-y-1/2  font-bold">VII</div>
+                <div class="text-lg absolute bottom-[23%] left-[9%] transform -translate-y-1/2  font-bold">VIII</div>
+                <div class="text-lg absolute top-1/2 left-4 transform  -translate-y-1/2  font-bold">IX</div>
+                <div class="text-lg absolute top-[21%] left-[9%] transform translate-y-1/2  font-bold">X</div>
+                <div class="text-lg absolute top-[5%] left-[25%] transform translate-y-1/2  font-bold">XI</div>
+                <div class="text-lg absolute top-4 left-1/2 transform -translate-x-1/2 -translate-y-1/2  font-bold">XII</div>
+                <!-- minute markers -->
+                <!-- minute markers-1 -->
+                <div id="text" class="h-[12px] w-[1px]  absolute top-[3%] right-[45%] " style="transform: rotateZ(6deg)"></div>
+                <div id="text2" class="h-[12px] w-[1px]  absolute top-[4%] right-[40.2%] " style="transform: rotateZ(12deg)"></div>
+                <div id="text3" class="h-[12px] w-[1px]  absolute top-[5%] right-[35.8%] " style="transform: rotateZ(18deg)"></div>
+                <div id="text4" class="h-[12px] w-[1px]  absolute top-[7%] right-[31.4%] " style="transform: rotateZ(24deg)"></div>
+                <!-- id="text2" minute markers-2 -->
+                <div id="text5" class="h-[12px] w-[1px]  absolute top-[12%] right-[23%] " style="transform: rotateZ(36deg)"></div>
+                <div id="text6" class="h-[12px] w-[1px]  absolute top-[14.6%] right-[19%] " style="transform: rotateZ(42deg)"></div>
+                <div id="text7" class="h-[12px] w-[1px]  absolute top-[18%] right-[15.8%] " style="transform: rotateZ(48deg)"></div>
+                <div id="text8" class="h-[12px] w-[1px]  absolute top-[22%] right-[13%] " style="transform: rotateZ(54deg)"></div>
+                <!-- id="text2" minute markers-3 -->
+                <div id="text9" class="h-[12px] w-[1px]  absolute top-[30.5%] right-[9%] " style="transform: rotateZ(66deg)"></div>
+                <div id="text10" class="h-[12px] w-[1px]  absolute top-[34.6%] right-[6.6%] " style="transform: rotateZ(72deg)"></div>
+                <div id="text11" class="h-[12px] w-[1px]  absolute top-[39.2%] right-[5%] " style="transform: rotateZ(78deg)"></div>
+                <div id="text12" class="h-[12px] w-[1px]  absolute top-[43.8%] right-[4%] " style="transform: rotateZ(84deg)"></div>
+                <!-- id="text" minute markers-4 -->
+                <div id="text13" class="h-[12px] w-[1px]  absolute bottom-[30.5%] right-[9%] " style="transform: rotateZ(114deg)"></div>
+                <div id="text14" class="h-[12px] w-[1px]  absolute bottom-[34.6%] right-[6.6%] " style="transform: rotateZ(108deg)"></div>
+                <div id="text15" class="h-[12px] w-[1px]  absolute bottom-[39.2%] right-[5%] " style="transform: rotateZ(102deg)"></div>
+                <div id="text16" class="h-[12px] w-[1px]  absolute bottom-[43.8%] right-[4%] " style="transform: rotateZ(96deg)"></div>
+                <!-- id="text" minute markers-9 -->
+                <div id="text17" class="h-[12px] w-[1px]  absolute bottom-[30.5%] left-[9%] " style="transform: rotateZ(246deg)"></div>
+                <div id="text18" class="h-[12px] w-[1px]  absolute bottom-[34.6%] left-[6.6%] " style="transform: rotateZ(252deg)"></div>
+                <div id="text19" class="h-[12px] w-[1px]  absolute bottom-[39.2%] left-[5%] " style="transform: rotateZ(258deg)"></div>
+                <div id="text20" class="h-[12px] w-[1px]  absolute bottom-[43.8%] left-[4%] " style="transform: rotateZ(264deg)"></div>
+                <!-- id="text" minute markers-9 -->
+                <div id="text21" class="h-[12px] w-[1px]  absolute top-[30.5%] left-[9%] " style="transform: rotateZ(294deg)"></div>
+                <div id="text22" class="h-[12px] w-[1px]  absolute top-[34.6%] left-[6.6%] " style="transform: rotateZ(288deg)"></div>
+                <div id="text23" class="h-[12px] w-[1px]  absolute top-[39.2%] left-[5%] " style="transform: rotateZ(282deg)"></div>
+                <div id="text24" class="h-[12px] w-[1px]  absolute top-[43.8%] left-[4%] " style="transform: rotateZ(276deg)"></div>
+                <!-- id="text" minute markers-5 -->
+                <div id="text25" class="h-[12px] w-[1px]  absolute bottom-[12%] right-[23%] " style="transform: rotateZ(144deg)"></div>
+                <div id="text26" class="h-[12px] w-[1px]  absolute bottom-[14.6%] right-[19%] " style="transform: rotateZ(138deg)"></div>
+                <div id="text27" class="h-[12px] w-[1px]  absolute bottom-[18%] right-[15.8%] " style="transform: rotateZ(132deg)"></div>
+                <div id="text28" class="h-[12px] w-[1px]  absolute bottom-[22%] right-[13%] " style="transform: rotateZ(126deg)"></div>
+                <!-- id="text" minute markers-6 -->
+                <div id="text29" class="h-[12px] w-[1px]  absolute bottom-[3%] right-[45%] " style="transform: rotateZ(174deg)"></div>
+                <div id="text30" class="h-[12px] w-[1px]  absolute bottom-[4%] right-[40.2%] " style="transform: rotateZ(168deg)"></div>
+                <div id="text31" class="h-[12px] w-[1px]  absolute bottom-[5%] right-[35.8%] " style="transform: rotateZ(162deg)"></div>
+                <div id="text32" class="h-[12px] w-[1px]  absolute bottom-[7%] right-[31.4%] " style="transform: rotateZ(156deg)"></div>
+                <!-- id="text" minute markers-7 -->
+                <div id="text33" class="h-[12px] w-[1px]  absolute bottom-[3%] left-[45%] " style="transform: rotateZ(6deg)"></div>
+                <div id="text34" class="h-[12px] w-[1px]  absolute bottom-[4%] left-[40.2%] " style="transform: rotateZ(12deg)"></div>
+                <div id="text35" class="h-[12px] w-[1px]  absolute bottom-[5%] left-[35.8%] " style="transform: rotateZ(18deg)"></div>
+                <div id="text36" class="h-[12px] w-[1px]  absolute bottom-[7%] left-[31.4%] " style="transform: rotateZ(24deg)"></div>
+                <!-- id="text" minute markers-8 -->
+                <div id="text37" class="h-[12px] w-[1px]  absolute bottom-[12%] left-[23%] " style="transform: rotateZ(216deg)"></div>
+                <div id="text38" class="h-[12px] w-[1px]  absolute bottom-[14.6%] left-[19%] " style="transform: rotateZ(222deg)"></div>
+                <div id="text39" class="h-[12px] w-[1px]  absolute bottom-[18%] left-[15.8%] " style="transform: rotateZ(228deg)"></div>
+                <div id="text40" class="h-[12px] w-[1px]  absolute bottom-[22%] left-[13%] " style="transform: rotateZ(234deg)"></div>
+                <!-- id="text" minute markers-10 -->
+                <div id="text41" class="h-[12px] w-[1px]  absolute top-[12%] left-[23%] " style="transform: rotateZ(324deg)"></div>
+                <div id="text42" class="h-[12px] w-[1px]  absolute top-[14.6%] left-[19%] " style="transform: rotateZ(318deg)"></div>
+                <div id="text43" class="h-[12px] w-[1px]  absolute top-[18%] left-[15.8%] " style="transform: rotateZ(312deg)"></div>
+                <div id="text44" class="h-[12px] w-[1px]  absolute top-[22%] left-[13%] " style="transform: rotateZ(306deg)"></div>
+                <!-- id="text" minute markers-12 -->
+                <div id="text45" class="h-[12px] w-[1px]  absolute top-[3%] left-[45%] " style="transform: rotateZ(354deg)"></div>
+                <div id="text46" class="h-[12px] w-[1px]  absolute top-[4%] left-[40.2%] " style="transform: rotateZ(348deg)"></div>
+                <div id="text47" class="h-[12px] w-[1px]  absolute top-[5%] left-[35.8%] " style="transform: rotateZ(342deg)"></div>
+                <div id="text48" class="h-[12px] w-[1px]  absolute top-[7%] left-[31.4%] " style="transform: rotateZ(336deg)"></div>
+            </div>
+        </div>
+    </section>
+    <script src="./js/index.js"></script>
+</body>
+</html>

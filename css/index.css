@@ -1,0 +1,8 @@
+:root{
+    --white-color: #fff;
+    --off-white-color: #ececec;
+    --black-color: #000;
+}
+a{
+    background-image: url(../img/bg-img-2.jpg);
+}
